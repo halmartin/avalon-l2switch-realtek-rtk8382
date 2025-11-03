@@ -1,0 +1,1 @@
+/home/huse/Platform/rtk8382_merge/u-boot-2011.12/../sdk/system/linux/linux-2.6.32.x/include/linux/mtd/rtk_flash_common.h

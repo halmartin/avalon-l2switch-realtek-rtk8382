@@ -1,0 +1,8 @@
+
+export PATH=/usr/local/bin:/usr/bin:/bin:/usr/local/games:/usr/games
+
+export PATH=$PATH:/opt/realtek/toolchain/linux/v2.6.19/mips-linux-uclibc/bin/
+
+export PATH=$PATH:/opt/realtek/toolchain/linux/v2.6.32.58/msdk-4.3.6-mips-EB-2.6.32-0.9.30.3-m32-120424/bin/
+
+export PATH=$PATH:./
